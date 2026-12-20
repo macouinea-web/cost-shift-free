@@ -6,6 +6,17 @@ Compare a supplier price list against your store export before changing prices. 
 
 [Watch the 28-second demo](https://youtu.be/_3lAPEMXfs4) · The video shows 120 fictional SKUs in the US$39 edition. The free download checks up to 25 rows per file.
 
+**More than 25 rows?** [Get the 50,000-row edition for US$39 once](https://macouinea.gumroad.com/l/cost-shift?utm_source=github25&utm_medium=readme&utm_campaign=supplier_check) · One business, up to 15 MB per CSV. Both editions run offline. Try 25 matching rows first to check your column mapping.
+
+<details>
+<summary>How we tested the 50,000-row limit</summary>
+
+We ran the version 1.0 calculation engine on two fictional files with the same 50,000 unique SKUs in opposite orders. Each item sells for 100 with a fixed cost of 1 per unit. At a 30% margin target, supplier costs of 50, 69, 70, 80 and 100 repeat equally.
+
+The engine returned 20,000 at or above target, 20,000 below target but profitable, and 10,000 losses. We checked every status and minimum price and read back all 50,000 exported rows. This checks the calculation and export count. Browser speed depends on your device.
+
+</details>
+
 **Did the pack size change?** [Check unit costs before importing](#same-carton-price-fewer-pieces) or [see the Swiss example in French and German](Suisse.md).
 
 ![Cost Shift showing a fictional catalog with five items below target including one loss, plus two unresolved matches](Preview.png)
