@@ -4,6 +4,10 @@ Compare a supplier price list against your store export before changing prices. 
 
 **[Download the free offline tool](https://github.com/macouinea-web/cost-shift-free/releases/download/demo-2026-12-20/Cost-Shift-Free.zip)** · [Inspect all 25 example results](Example.csv) · No checkout or sign-in
 
+[Watch the 28-second demo](https://youtu.be/_3lAPEMXfs4) · The video shows 120 fictional SKUs in the US$39 edition. The free download checks up to 25 rows per file.
+
+**Did the pack size change?** [Check unit costs before importing](#same-carton-price-fewer-pieces) or [see the Swiss example in French and German](Suisse.md).
+
 ![Cost Shift showing a fictional catalog with five items below target including one loss, plus two unresolved matches](Preview.png)
 
 ## Try a price change
@@ -26,7 +30,11 @@ Use UTF-8 CSV, up to 15 MB per file. Match currency, tax-exclusive basis and pac
 
 ## Same carton price, fewer pieces?
 
-A €12 carton falls from 100 to 80 pieces. The price per piece rises from €0.12 to €0.15 **(+25%)**. Comparing carton prices alone misses it. With just a few items, divide each net carton price by its own pack count before using the tool.
+A supplier keeps the carton at CHF 12 but cuts the contents from 100 to 80 pieces. Each piece now costs CHF 0.15 instead of CHF 0.12, **up 25%**. Each box below represents four pieces.
+
+![At CHF 12 per carton, 100 pieces cost CHF 0.12 each and 80 cost CHF 0.15 each.](Pack-size.svg)
+
+Cost Shift compares prices on the same unit basis. It cannot detect a change in pack size from the price alone. Divide each net carton price by its own piece count first. If the count is missing or zero, hold that row for supplier confirmation.
 
 **See what you receive** · [One-page report (PDF)](Pack-review.pdf) · [Working file (CSV)](Pack-review.csv)
 
