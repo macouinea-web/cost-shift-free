@@ -2,7 +2,7 @@
 
 Compare a supplier price list against your store export before changing prices. See which items would sell at a loss, which fall short of your margin target and which need a manual cost check.
 
-**[Download the free offline tool](https://github.com/macouinea-web/cost-shift-free/raw/refs/heads/main/Cost-Shift-Free.zip)** · [Inspect all 25 example results](Example.csv) · No checkout or sign-in
+**[Download the free offline tool](https://github.com/macouinea-web/cost-shift-free/releases/download/demo-2026-12-20/Cost-Shift-Free.zip)** · [Inspect all 25 example results](Example.csv) · No checkout or sign-in
 
 ![Cost Shift showing a fictional catalog with five items below target including one loss, plus two unresolved matches](Preview.png)
 
