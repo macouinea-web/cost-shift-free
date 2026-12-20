@@ -1,0 +1,4 @@
+﻿Référence;Ligne des deux fichiers;Ancien CHF;Ancienne quantité;Ancien ct par pièce;Nouveau CHF;Nouvelle quantité;Nouveau ct par pièce;Variation en pour cent;Décision;Action
+CH-101;2;12.00;100;12;12.00;80;15;25;Vérifier le tarif;Faire confirmer les 15 centimes par pièce par le fournisseur.
+CH-102;3;12.00;100;12;9.60;80;12;0;Modifier les deux champs;Après validation, mettre à jour ensemble le prix et la quantité.
+CH-103;4;12.00;100;12;12.00;0;;;Bloquer la ligne;Demander la quantité exacte et recalculer avant import.

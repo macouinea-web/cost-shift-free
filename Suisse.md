@@ -1,0 +1,35 @@
+# Cost Shift · Suisse / Schweiz
+
+**[Rapport PDF · Musterbericht](Cost-Shift-CH.pdf)** · [CSV français](Cost-Shift-FR.csv) · [CSV Deutsch](Cost-Shift-DE.csv)
+
+## Même prix, moins de pièces
+
+Avant de valider un tarif fournisseur, comparez le prix d’une pièce. Dans cet exemple fictif, les montants sont en CHF hors TVA et transport.
+
+| Référence | Ancien lot | Nouveau lot | Décision avant import |
+| --- | --- | --- | --- |
+| CH-101 | 12.00 / 100 | 12.00 / 80 | 12 → 15 centimes **(+25 %)**. Confirmer le tarif. |
+| CH-102 | 12.00 / 100 | 9.60 / 80 | Toujours 12 centimes. Modifier prix et quantité ensemble après validation. |
+| CH-103 | 12.00 / 100 | 12.00 / 0 | Coût inconnu. Bloquer cette ligne et demander la quantité. |
+
+**[Demander un devis sur 11freelancer](https://11freelancer.ch/profil/cost-shift)** · Cliquez sur « Cost Shift kontaktieren ». Indiquez le nombre de lignes, l’unité et le délai souhaité. Aucun fichier ni donnée client à ce stade.
+
+Pilote assisté par IA, tarif indicatif de **149 €** pour 100 références maximum. Deux CSV de 100 lignes chacun au plus, identifiant commun, une devise et un tarif. Rapport et CSV sous deux jours ouvrés estimés après accord écrit sur le prix et la confidentialité et réception de données adaptées. Aucune modification de la boutique.
+
+## Gleicher Preis, weniger Stück
+
+Vergleichen Sie vor dem Import den Stückpreis. Alle Preise in diesem fiktiven Beispiel sind in CHF, ohne MWST und Fracht.
+
+| Artikel | Alter Karton | Neuer Karton | Entscheid vor dem Import |
+| --- | --- | --- | --- |
+| CH-101 | 12.00 / 100 | 12.00 / 80 | 12 → 15 Rappen **(+25 %)**. Preis bestätigen lassen. |
+| CH-102 | 12.00 / 100 | 9.60 / 80 | Weiterhin 12 Rappen. Nach Bestätigung Preis und Menge gemeinsam ändern. |
+| CH-103 | 12.00 / 100 | 12.00 / 0 | Stückpreis unbekannt. Zeile sperren und Stückzahl erfragen. |
+
+**[Cost Shift auf 11freelancer kontaktieren](https://11freelancer.ch/profil/cost-shift)** · Zeilenzahl, Einheit und Wunschtermin genügen. Bitte keine Dateien oder Kundendaten senden.
+
+KI-gestützter Pilotauftrag für bis zu 100 Artikel zum Richtpreis von **149 EUR**. Zwei CSV-Dateien mit je höchstens 100 Zeilen, gemeinsame Artikelnummern, eine Währung und eine Preisstufe. Kurzbericht und CSV voraussichtlich innerhalb von zwei Arbeitstagen nach schriftlicher Einigung über Preis und Datenschutz und Eingang geeigneter Daten. Keine Änderungen am Shop.
+
+---
+
+[Cost Shift Free](README.md) · Pour comparer vous-même des produits de même conditionnement. Für den eigenen Vergleich bei unveränderter Packungsgrösse.
