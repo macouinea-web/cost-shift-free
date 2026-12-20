@@ -1,10 +1,14 @@
-# Cost Shift · Suisse / Schweiz
+# Cost Shift · Contrôle des tarifs fournisseurs / Lieferpreise prüfen
+
+**149 € indicatifs pour 100 références maximum.** On compare vos deux tarifs et les quantités par lot. Vous recevez un rapport et un CSV qui indiquent quelles lignes valider, corriger ou bloquer avant import.
+
+**Richtpreis 149 EUR für bis zu 100 Artikel.** Wir vergleichen zwei Preislisten und die Packungsgrössen. Im Bericht und in der CSV-Datei sehen Sie, welche Positionen Sie vor dem Import freigeben, korrigieren oder sperren sollten.
 
 **[Demander un devis par e-mail · Schriftliche Offerte anfragen](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header)**
 
-Choisissez **149 €** dans le formulaire, puis indiquez votre e-mail professionnel. Réponse en français ou en anglais. Aucun fichier ni paiement demandé.
+Cochez **€149 · Pack size and unit cost check** et indiquez votre e-mail professionnel. Réponse en français ou en anglais. Aucun fichier ni paiement demandé.
 
-Wählen Sie im Formular **149 €** und geben Sie Ihre geschäftliche E-Mail-Adresse an. Antwort auf Französisch oder Englisch. Keine Dateien oder Zahlung erforderlich.
+Wählen Sie **€149 · Pack size and unit cost check** und geben Sie Ihre geschäftliche E-Mail-Adresse an. Antwort auf Französisch oder Englisch. Keine Dateien oder Zahlung erforderlich.
 
 **[Rapport PDF · Musterbericht](Cost-Shift-CH.pdf)** · [CSV français](Cost-Shift-FR.csv) · [CSV Deutsch](Cost-Shift-DE.csv)
 
