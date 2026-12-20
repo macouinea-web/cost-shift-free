@@ -1,5 +1,7 @@
 # Cost Shift · Contrôle des tarifs fournisseurs / Lieferpreise prüfen
 
+**[25 % ou 33,33 % ?](Marge.md)** · Taux de marque et taux de marge sur un même article. Deux CSV gratuits pour refaire le calcul en CHF.
+
 [Remise de 10 % · 10 % Rabatt](#rabatt)  ·  [Cost Shift · 50 000 lignes / Zeilen · 39 USD](https://macouinea.gumroad.com/l/cost-shift?utm_source=github&utm_medium=suisse&utm_campaign=remise10)
 
 **[Télécharger l’essai gratuit · Kostenlos herunterladen (ZIP)](https://github.com/macouinea-web/cost-shift-free/releases/download/demo-2026-12-20/Cost-Shift-Free.zip)**  
