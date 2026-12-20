@@ -1,5 +1,7 @@
 # Cost Shift · Contrôle des tarifs fournisseurs / Lieferpreise prüfen
 
+[Remise de 10 % · 10 % Rabatt](#rabatt)  ·  [Cost Shift · 50 000 lignes / Zeilen · 39 USD](https://macouinea.gumroad.com/l/cost-shift?utm_source=github&utm_medium=suisse&utm_campaign=remise10)
+
 **[Télécharger l’essai gratuit · Kostenlos herunterladen (ZIP)](https://github.com/macouinea-web/cost-shift-free/releases/download/demo-2026-12-20/Cost-Shift-Free.zip)**  
 25 lignes par CSV, sans inscription. Décompressez le ZIP sur ordinateur et ouvrez `Cost Shift Free.html`. Pour suivre [le tutoriel Excel de 44 secondes](https://youtu.be/GqfYnv9gzPw), utilisez les lignes 9 à 11 de `store.csv` et `vendor.csv`, en comptant l’en-tête. Les références 000007, 000008 et 000009 ont respectivement une, zéro et deux correspondances. Vérifiez le fichier complet avant tout import.
 
@@ -50,3 +52,23 @@ KI-gestützter Pilotauftrag für bis zu 100 Artikel zum Richtpreis von **149 EUR
 ---
 
 [Cost Shift Free](README.md) · Pour comparer vous-même des produits de même conditionnement. Für den eigenen Vergleich bei unveränderter Packungsgrösse.
+
+
+## Rabatt
+
+**[Remise de 10 % · Voir la vidéo de 15 secondes](https://youtube.com/shorts/OTvbo9Zmq8E)**
+
+Un article coûte 30 CHF par pièce. Combien en vendre pour conserver 60 CHF de marge sur coûts variables ? Exemple fictif, hors TVA et frais fixes.
+
+| Prix / Preis | Marge par pièce / Beitrag je Stück | En % du prix / Anteil am Preis | Quantité / Stück | Total |
+| ---: | ---: | ---: | ---: | ---: |
+| 50 CHF | 20 CHF | 40,00 % | 3 | 60 CHF |
+| 45 CHF | 15 CHF | 33,33 % | 4 | 60 CHF |
+
+**Dans Excel** · Si A2 contient le prix de vente et B2 le coût variable par pièce, saisissez `=(A2-B2)/A2` et choisissez le format pourcentage. Pour un prix supérieur au coût, divisez la marge totale souhaitée par la marge par pièce, puis arrondissez au nombre entier supérieur. Avec un prix de 45 CHF, cela donne 60 ÷ 15 = 4 pièces.
+
+**In Excel** · A2 enthält den Verkaufspreis, B2 die variablen Stückkosten von 30 CHF. Formatieren Sie `=(A2-B2)/A2` als Prozentwert. Bei 10 % Rabatt sinkt der Deckungsbeitrag pro Stück von 20 auf 15 CHF. Für denselben Gesamtbeitrag von 60 CHF brauchen Sie vier statt drei Verkäufe. Ohne MWST und Fixkosten.
+
+**[Cost Shift · 39 USD](https://macouinea.gumroad.com/l/cost-shift?utm_source=github&utm_medium=suisse&utm_campaign=remise10)** · Achat unique pour une entreprise, jusqu’à 50 000 lignes et 15 Mo par CSV. Testez d’abord 25 lignes gratuitement. Le logiciel calcule la marge par référence. Le volume à vendre se calcule séparément comme ci-dessus.
+
+Einmalkauf für ein Unternehmen, bis zu 50 000 Zeilen und 15 MB pro CSV. Testen Sie zuerst 25 Zeilen kostenlos. Die Software berechnet die Marge pro Artikel. Die nötige Absatzmenge berechnen Sie separat wie oben.
