@@ -4,9 +4,11 @@ Vous achetez à **30 CHF** et vendez à **40 CHF**. Les 10 CHF de marge représe
 
 ## Refaites le calcul gratuitement
 
-1. Sur ordinateur, [téléchargez Cost Shift Free](https://github.com/macouinea-web/cost-shift-free/releases/download/demo-2026-12-20/Cost-Shift-Free.zip). Décompressez le ZIP et ouvrez `Cost Shift Free.html` dans votre navigateur.
-2. Enregistrez les deux exemples fictifs [Boutique-CHF.csv](Boutique-CHF.csv) et [Fournisseur-CHF.csv](Fournisseur-CHF.csv) avec le bouton **Download raw file** de chaque page GitHub.
-3. Cliquez sur **Compare CSV files**. Chargez Boutique dans **Store** et Fournisseur dans **Supplier**. Gardez la cible à **30 %** et vérifiez les correspondances avant de lancer le calcul.
+**[Télécharger le pack CHF gratuit (ZIP, 15 Ko)](https://raw.githubusercontent.com/macouinea-web/cost-shift-free/main/Cost-Shift-CHF.zip)** · Logiciel et fichiers d’exercice inclus. Sans compte ni paiement.
+
+1. Sur ordinateur, décompressez le ZIP et ouvrez `Cost Shift Free.html`.
+2. Cliquez sur **Compare CSV files**. Choisissez **Boutique-CHF.csv** dans **Store** et **Fournisseur-CHF.csv** dans **Supplier**.
+3. Gardez **CHF** et la cible de **30 %**. Vérifiez les colonnes ci-dessous et lancez la comparaison. Les deux lignes AVANT et REMISE servent à [l’exercice de remise](Suisse.md#rabatt).
 
 | Fichier | Champs dans l’ordre | Colonnes à choisir |
 |---|---|---|
