@@ -28,7 +28,11 @@ Use UTF-8 CSV, up to 15 MB per file. Match currency, tax-exclusive basis and pac
 
 A €12 carton falls from 100 to 80 pieces. The price per piece rises from €0.12 to €0.15 **(+25%)**. Comparing carton prices alone misses it. With just a few items, divide each net carton price by its own pack count before using the tool.
 
-**Optional pack size review · €149 indicative.** For up to 100 distinct items across two CSVs (100 rows each), get a spreadsheet with old and new unit costs, pack changes and rows to hold for clarification. Unclear matches stay unresolved. One currency, one price tier and a shared variant ID required. No store access or edits. Estimated delivery in two business days after written agreement and receipt of suitable files.
+**See what you receive** · [One-page report (PDF)](Pack-review.pdf) · [Working file (CSV)](Pack-review.csv)
+
+In this fictional supplier update, three packs need different decisions. A 25 kg pack shrinks to 20 kg at the same £50 price, so its unit cost rises 25%. A second pack shrinks but gets cheaper in proportion. A third lists zero weight, so its new unit cost stays blank until the supplier confirms it.
+
+**Optional pack size review · €149 indicative.** For up to 100 distinct items across two CSVs (100 rows each), get a summary report and a CSV with old and new unit costs, pack changes and rows to hold for clarification. Unclear matches stay unresolved. One currency, one price tier and a shared variant ID required. No store access or edits. Estimated delivery in two business days after written agreement and receipt of suitable files.
 
 [Request a private estimate · Demander un devis](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header) · Select **pack size review · €149**. Only your email and service choice are required. No files, GitHub account or payment needed. Final price, tax, data handling and delivery are agreed in writing before work starts.
 
