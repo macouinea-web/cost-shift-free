@@ -1,0 +1,4 @@
+﻿SKU,Old row,New row,Old GBP,Old kg,New GBP,New kg,Old GBP per kg,New GBP per kg,Change percent,Decision,Action
+DEMO-A,2,2,50,25,50,20,2.00,2.50,25,Review,Confirm the agreed cost per kg before import.
+DEMO-B,3,3,50,25,40,20,2.00,2.00,0,Update,Update both pack fields together if confirmed.
+DEMO-C,4,4,50,25,50,0,2.00,,,Hold,Request a positive net weight. Recalculate before import.
