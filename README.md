@@ -30,7 +30,7 @@ A €12 carton falls from 100 to 80 pieces. The price per piece rises from €0.
 
 **Optional pack size review · €149 indicative.** For up to 100 distinct items across two CSVs (100 rows each), get a spreadsheet with old and new unit costs, pack changes and rows to hold for clarification. Unclear matches stay unresolved. One currency, one price tier and a shared variant ID required. No store access or edits. Estimated delivery in two business days after written agreement and receipt of suitable files.
 
-[Request a quote without uploading your data](https://github.com/macouinea-web/cost-shift-free/issues/new?title=Pack%20size%20review%20estimate&body=Public%20request.%20No%20files%2C%20links%2C%20names%2C%20SKUs%2C%20contact%20details%20or%20business%20data.%20Use%20ranges%20only.%0A%0AApproximate%20number%20of%20items%20(1-25%20%2F%2026-50%20%2F%2051-100)%3A%0ADo%20both%20exports%20share%20a%20stable%20item%20ID%3F%20(yes%20%2F%20unsure)%0ADoes%20each%20file%20show%20the%20units%20per%20pack%3F%20(yes%20%2F%20unsure)%0APreferred%20delivery%20week%3A%0A%0APlease%20confirm%20eligibility%2C%20total%20price%20and%20private%20transfer%20process%20before%20any%20work.). GitHub issues are public. Share only the requested ranges and yes/no answers. No order is placed. Final price, tax, data handling and delivery are agreed privately before work starts.
+[Request a private estimate · Demander un devis](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header) · Select **pack size review · €149**. Only your email and service choice are required. No files, GitHub account or payment needed. Final price, tax, data handling and delivery are agreed in writing before work starts.
 
 ## Privacy and use
 
