@@ -1,5 +1,11 @@
 # Cost Shift · Suisse / Schweiz
 
+**[Demander un devis par e-mail · Schriftliche Offerte anfragen](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header)**
+
+Choisissez **149 €** dans le formulaire, puis indiquez votre e-mail professionnel. Réponse en français ou en anglais. Aucun fichier ni paiement demandé.
+
+Wählen Sie im Formular **149 €** und geben Sie Ihre geschäftliche E-Mail-Adresse an. Antwort auf Französisch oder Englisch. Keine Dateien oder Zahlung erforderlich.
+
 **[Rapport PDF · Musterbericht](Cost-Shift-CH.pdf)** · [CSV français](Cost-Shift-FR.csv) · [CSV Deutsch](Cost-Shift-DE.csv)
 
 [Vidéo en français](https://raw.githubusercontent.com/macouinea-web/cost-shift-free/main/Cost-Shift-FR.mp4) · [Video auf Deutsch](https://raw.githubusercontent.com/macouinea-web/cost-shift-free/main/Cost-Shift-DE.mp4) · MP4 · 15 s · < 1 MB
