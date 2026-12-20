@@ -30,6 +30,8 @@ The engine returned 20,000 at or above target, 20,000 below target but profitabl
 
 ## Check your own files
 
+**Using a previous version?** Rebuild reports from the original files with 1.3.1. Earlier exports could make two different SKUs look identical. Import the new CSV as UTF-8 with the SKU column set to Text. For exact matching in software, follow the instructions in `Read me.txt` for this version only.
+
 Use matching subsets of up to 25 data rows **per file**. The tool rejects larger inputs without silently dropping rows. Check for duplicates in your full sources before relying on a subset. Keep SKU columns as text, including when importing the result into a spreadsheet.
 
 | File | Required columns | Optional |
@@ -53,7 +55,7 @@ In this fictional supplier update, three packs need different decisions. A 25 kg
 
 **Optional pack size review · €149 indicative.** For up to 100 distinct items across two CSVs (100 rows each), get a summary report and a CSV with old and new unit costs, pack changes and rows to hold for clarification. Unclear matches stay unresolved. One currency, one price tier and a shared variant ID required. No store access or edits. Estimated delivery in two business days after written agreement and receipt of suitable files.
 
-[Request a private estimate · Demander un devis](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header) · Select **pack size review · €149**. Only your email and service choice are required. No files, GitHub account or payment needed. Final price, tax, data handling and delivery are agreed in writing before work starts.
+[Request a private estimate · Demander un devis](https://docs.google.com/forms/d/e/1FAIpQLSeHPK9e9x90w0DXPV5r4Rs6PxlWtelJrTZ-rwm3_yTf-tQsVA/viewform?usp=header) · Select **€149 · Pack size and unit cost check**. Only your email and service choice are required. No files, GitHub account or payment needed. Final price, tax, data handling and delivery are agreed in writing before work starts.
 
 ## Privacy and use
 
@@ -63,4 +65,6 @@ Free for internal business use. No expiry. No resale or redistribution. This is 
 
 **Need to check more than 25 rows?** [Cost Shift for up to 50,000 rows per file](https://macouinea.gumroad.com/l/cost-shift?utm_source=github25&utm_medium=readme&utm_campaign=supplier_check) costs US$39 once for one business. The same file-size limit and input rules apply. Reopen the original files in the larger edition.
 
-ZIP SHA-256 · B9537C87F953DCDED630FE976A81A457AE1F715AE8C52B8D7B8C839B6AEEC620
+**Verify the 1.3.1 ZIP** · SHA-256
+
+    B0F2856D1AABC053B23613349BBFD0805E7FB685757D2FEFB9D188E2A569082A
