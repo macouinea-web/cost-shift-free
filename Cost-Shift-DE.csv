@@ -1,4 +1,4 @@
-﻿Artikel;Zeile in beiden Dateien;Alt CHF;Alt Stück;Alt Rp pro Stück;Neu CHF;Neu Stück;Neu Rp pro Stück;Änderung in Prozent;Entscheid;Aktion
-CH-101;2;12.00;100;12;12.00;80;15;25;Preis prüfen;Stückpreis von 15 Rp. beim Lieferanten bestätigen lassen.
-CH-102;3;12.00;100;12;9.60;80;12;0;Beide Felder ändern;Nach Bestätigung Preis und Menge gemeinsam aktualisieren.
-CH-103;4;12.00;100;12;12.00;0;;;Import stoppen;Stückzahl erfragen und neu rechnen. Nur diese Zeile sperren.
+﻿Artikel,Zeile in beiden Dateien,Alt CHF,Alt Stück,Alt Rp pro Stück,Neu CHF,Neu Stück,Neu Rp pro Stück,Änderung in Prozent,Entscheid,Aktion
+CH-101,2,12.00,100,12,12.00,80,15,25,Preis prüfen,Stückpreis von 15 Rp. beim Lieferanten bestätigen lassen.
+CH-102,3,12.00,100,12,9.60,80,12,0,Beide Felder ändern,Nach Bestätigung Preis und Menge gemeinsam aktualisieren.
+CH-103,4,12.00,100,12,12.00,0,,,Import stoppen,Stückzahl erfragen und neu rechnen. Nur diese Zeile sperren.
