@@ -2,6 +2,8 @@
 
 **[Rapport PDF · Musterbericht](Cost-Shift-CH.pdf)** · [CSV français](Cost-Shift-FR.csv) · [CSV Deutsch](Cost-Shift-DE.csv)
 
+[Vidéo en français](https://raw.githubusercontent.com/macouinea-web/cost-shift-free/main/Cost-Shift-FR.mp4) · [Video auf Deutsch](https://raw.githubusercontent.com/macouinea-web/cost-shift-free/main/Cost-Shift-DE.mp4) · MP4 · 15 s · < 1 MB
+
 ## Même prix, moins de pièces
 
 Avant de valider un tarif fournisseur, comparez le prix d’une pièce. Dans cet exemple fictif, les montants sont en CHF hors TVA et transport.
