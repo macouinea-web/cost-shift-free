@@ -4,7 +4,7 @@
 
 [Remise de 10 % · 10 % Rabatt](#rabatt)  ·  [Cost Shift · 50 000 lignes / Zeilen · 39 USD](https://macouinea.gumroad.com/l/cost-shift?utm_source=github&utm_medium=suisse&utm_campaign=remise10)
 
-**[Télécharger l’essai gratuit · Kostenlos herunterladen (ZIP)](https://github.com/macouinea-web/cost-shift-free/releases/download/demo-2026-12-20/Cost-Shift-Free.zip)**  
+**[Télécharger le pack CHF gratuit · CHF-Paket kostenlos herunterladen (ZIP, 15 Ko)](https://raw.githubusercontent.com/macouinea-web/cost-shift-free/main/Cost-Shift-CHF.zip)**  
 25 lignes par CSV, sans inscription. Décompressez le ZIP sur ordinateur et ouvrez `Cost Shift Free.html`. Pour suivre [le tutoriel Excel de 44 secondes](https://youtu.be/GqfYnv9gzPw), utilisez les lignes 9 à 11 de `store.csv` et `vendor.csv`, en comptant l’en-tête. Les références 000007, 000008 et 000009 ont respectivement une, zéro et deux correspondances. Vérifiez le fichier complet avant tout import.
 
 25 Zeilen pro CSV-Datei, ohne Anmeldung. ZIP am Computer entpacken und `Cost Shift Free.html` öffnen. Die Software vergleicht Stückpreise. Bei geänderter Packungsgrösse zuerst den Stückpreis berechnen.
@@ -57,6 +57,10 @@ KI-gestützter Pilotauftrag für bis zu 100 Artikel zum Richtpreis von **149 EUR
 
 
 ## Rabatt
+
+**Pack CHF gratuit en haut de page** · Dans le ZIP, ouvrez le guide **01 - Guide CHF.txt** et comparez les lignes **AVANT** et **REMISE**.
+
+Im CHF-Paket oben auf dieser Seite finden Sie die Anleitung **01 - Guide CHF.txt**. Vergleichen Sie die Zeilen **AVANT** und **REMISE**.
 
 **[Remise de 10 % · Voir la vidéo de 15 secondes](https://youtube.com/shorts/OTvbo9Zmq8E)**
 
